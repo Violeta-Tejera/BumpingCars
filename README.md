@@ -2,7 +2,7 @@
 
 ## Disclaimer
 
-The information displayed here is provided as is, you are using it at your own risk. Under no circumstances shall the author be liable for any kind of damages resulting from the use, misuse or inability to use of this code and information even though if the author had previously adivied of the possibility of such damages.
+The information displayed here is provided as it is, you are using it at your own risk. Under no circumstances shall the author be liable for any kind of damages resulting from the use, misuse or inability to use of this code and information even though if the author had previously advised of the possibility of such damages.
 
 ## Summary
 
@@ -56,3 +56,24 @@ A very straightforward algorithm was implemented. Each time a bumper is activate
 ## Instructions of use
 
 Connect the batteries to the robot and place it on the floor. Afterwards, pair the controller to the robot as per your controller's instructions. 
+
+## License
+
+This project is protected by the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0) license.
+
+[![CC BY-NC-SA 4.0][cc-by-nc-sa-image]][cc-by-nc-sa]
+
+[cc-by-nc-sa-image]: https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png
+[cc-by-nc-sa]: https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+### Extra Usage Restrictions
+
+The use of this project's materials for training, fine-tuning or developing Artificial Intelligence (AI) and Machine Learning (ML) models is expressly prohibited without prior written permission from the original author.
+
+This restriction applies to the entire project, including but not limited to:
+- Source code (.cpp, .h and other files)
+- Hardware designs and wiring diagrams.
+- Documentation and README files.
+- Images, illustrations and other project assets.
+
+Accessing, downloading or reproducing this project does not constitute permission to use its materials for AI training.
